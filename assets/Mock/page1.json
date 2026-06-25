@@ -1,0 +1,127 @@
+{
+  "page": 1,
+  "lastPage": 5,
+  "questions": [
+    {
+      "title": "O(A) agressor(a) já ameaçou você ou algum familiar com a finalidade de atingir a?",
+      "answers": [
+        {
+          "title": "Sim, utilizando arma de fogo",
+          "score": 3
+        },
+        {
+          "title": "Sim, utilizando faca",
+          "score": 3
+        },
+        {
+          "title": "Sim, de outra forma",
+          "score": 2
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) praticou algum(i) dessas agressões físicas contra você?",
+      "answers": [
+        {
+          "title": "Agarramento",
+          "score": 1
+        },
+        {
+          "title": "Chute",
+          "score": 2
+        },
+        {
+          "title": "Empurrão",
+          "score": 1
+        },
+        {
+          "title": "Encaracolamento",
+          "score": 2
+        },
+        {
+          "title": "Facada",
+          "score": 3
+        },
+        {
+          "title": "Socos",
+          "score": 2
+        },
+        {
+          "title": "Puxar cabelo",
+          "score": 1
+        },
+        {
+          "title": "Sufocamento",
+          "score": 3
+        },
+        {
+          "title": "Tapa",
+          "score": 1
+        },
+        {
+          "title": "Tiro",
+          "score": 3
+        },
+        {
+          "title": "Torturas diversas",
+          "score": 3
+        },
+        {
+          "title": "Nenhuma dessas",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Você necessitou de atendimento médico e/ou informação após algumas dessas agressões?",
+      "answers": [
+        {
+          "title": "Sim, Atendimento Médico",
+          "score": 3
+        },
+        {
+          "title": "Sim, Informação",
+          "score": 2
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) já o obrigou você a ter relações sexuais ou praticar atos sexuais contra a sua vontade?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 3
+        },
+        {
+          "title": "Não sei",
+          "score": 2
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) persegue você, demonstra ciúme excessivo, tenta controlar sua vida e as coisas que você faz? (quando você vai, com quem conversa, o tipo de roupa que usa etc.)",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 2
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    }
+  ]
+}

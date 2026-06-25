@@ -1,0 +1,153 @@
+{
+  "page": 2,
+  "lastPage": 5,
+  "questions": [
+    {
+      "title": "O(A) agressor(a) já teve algum destes comportamentos?",
+      "answers": [
+        {
+          "title": "Disse algo parecido com a frase \"Se não for minha, não será de mais ninguém\"",
+          "score": 1
+        },
+        {
+          "title": "Perturbou, perseguiu ou vigiou você nos locais que frequenta",
+          "score": 1
+        },
+        {
+          "title": "Proibiu você de visitar familiares ou amigos",
+          "score": 1
+        },
+        {
+          "title": "Proibiu você de trabalhar ou estudar",
+          "score": 1
+        },
+        {
+          "title": "Fez telefonemas, enviou mensagens pelo celular ou e-mails de forma insistente",
+          "score": 1
+        },
+        {
+          "title": "Impediu você de ter acesso a dinheiro, conta bancária ou outros bens, como documentos",
+          "score": 1
+        },
+        {
+          "title": "Teve outros comportamentos de ciúme excessivo e de controle sobre você",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Você já registrou ocorrência policial ou formulou pedido de medida protetiva de urgência envolvendo esse(a) mesmo(a) agressor(a)?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) já descumpriu medida protetiva anteriormente?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "As agressões ou ameaças do(a) agressor(a) contra você se tornaram mais frequentes ou mais graves nos últimos meses?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) faz uso abusivo de álcool, drogas ou medicamentos?",
+      "answers": [
+        {
+          "title": "Sim, de álcool",
+          "score": 1
+        },
+        {
+          "title": "Sim, de drogas ilícitas",
+          "score": 1
+        },
+        {
+          "title": "Sim, de medicamentos",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) tem alguma doença mental comprovada por avaliação médica?",
+      "answers": [
+        {
+          "title": "Sim e faz uso de medicação",
+          "score": 1
+        },
+        {
+          "title": "Sim e não faz uso de medicação",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) já tentou suicídio ou falou em suicidar-se?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    }
+  ]
+}

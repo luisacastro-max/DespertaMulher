@@ -1,0 +1,145 @@
+{
+  "page": 3,
+  "lastPage": 5,
+  "questions": [
+    {
+      "title": "O(A) agressor(a) está com dificuldades financeiras, está desempregado ou tem dificuldade de se manter no emprego?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) já usou, ameaçou usar arma de fogo contra você ou tem fácil acesso a uma arma?",
+      "answers": [
+        {
+          "title": "Sim, usou",
+          "score": 1
+        },
+        {
+          "title": "Sim, ameaçou usar",
+          "score": 1
+        },
+        {
+          "title": "Tem fácil acesso",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "O(A) agressor(a) já ameaçou ou agrediu seus filhos, outros familiares, amigos, colegas de trabalho, pessoas desconhecidas ou animais?",
+      "answers": [
+        {
+          "title": "Sim, filhos",
+          "score": 1
+        },
+        {
+          "title": "Sim, outros familiares",
+          "score": 1
+        },
+        {
+          "title": "Sim, amigos",
+          "score": 1
+        },
+        {
+          "title": "Sim, colegas de trabalho",
+          "score": 1
+        },
+        {
+          "title": "Sim, outras pessoas",
+          "score": 1
+        },
+        {
+          "title": "Sim, animais",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        },
+        {
+          "title": "Não sei",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Você se separou recentemente do(a) agressor(a), tentou ou manifestou intenção de se separar?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Você tem filhos?",
+      "answers": [
+        {
+          "title": "Sim, com o(a) agressor(a)",
+          "score": 2
+        },
+        {
+          "title": "Sim, de outro relacionamento",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Qual a faixa etária de seus filhos?",
+      "answers": [
+        {
+          "title": "0 a 11 anos",
+          "score": 1
+        },
+        {
+          "title": "12 a 17 anos",
+          "score": 1
+        },
+        {
+          "title": "A partir de 18 anos",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "title": "Algum de seus filhos é pessoa com deficiência?",
+      "answers": [
+        {
+          "title": "Sim",
+          "score": 1
+        },
+        {
+          "title": "Não",
+          "score": 0
+        }
+      ]
+    }
+  ]
+}
