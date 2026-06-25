@@ -1,16 +1,39 @@
-# troca_contexto
+# DespertaMulher
 
-A new Flutter project.
+Aplicativo Flutter de avaliação de risco de violência doméstica, com fluxo de perguntas e cálculo de risco em tempo real.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Questionário em múltiplas páginas carregado a partir de JSON em `assets/Mock`
+- Progresso visual com indicador de pergunta e porcentagem concluída
+- Atualização em tempo real de risco com resultado exibido durante o quiz
+- Classificação de risco com badge de cor fixa para `Alto`, `Médio` e `Baixo`
 
-A few resources to get you started if this is your first Flutter project:
+## Estrutura do projeto
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `lib/main.dart` - entrada do aplicativo
+- `lib/Screens/quiz/quiz_page.dart` - tela principal do questionário
+- `lib/Screens/quiz/question_widget.dart` - widget de perguntas e alternativas
+- `lib/Screens/result/result_summary_widget.dart` - resumo de riscos e classificação
+- `lib/Screens/quiz/quiz_server.dart` - carregamento de dados mock de `assets/Mock`
+- `assets/Mock/` - arquivos JSON das páginas de perguntas
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Como executar
+
+1. Instale as dependências:
+   ```bash
+   flutter pub get
+   ```
+2. Rode no dispositivo ou emulador:
+   ```bash
+   flutter run
+   ```
+
+## Observações
+
+- O app foi preparado para funcionar com Flutter 3.x e Dart 3.x.
+- Caso o Firebase ou outras integrações sejam adicionadas, ajuste o `pubspec.yaml` e a configuração de plataforma.
+
+## Contato
+
+- Repositório: https://github.com/luisacastro-max/DespertaMulher
